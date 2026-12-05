@@ -4,11 +4,11 @@
 from pathlib import Path
 
 ENTRY = (
-    "2 eggs + 1 tbsp milk + pinch salt, whisked 20s. "
-    "Medium heat, buttered pan 30s until foam. "
-    "Pour and tilt 45s until edges set. "
-    "Add 2 tbsp cheese and chives, fold, cook 20s, plate. "
-    "One pan, about 3 minutes."
+    "One pan, one perfect omelette, about 3 minutes. "
+    "Crack 2 eggs with 1 tbsp cold milk and a pinch of salt; whisk hard 20s until silky. "
+    "Medium heat: melt 1 tsp butter 30s until it foams and smells nutty. "
+    "Pour, tilt, and swirl 45s so the custard sets at the edges and stays tender in the center. "
+    "Scatter 2 tbsp sharp cheddar and a shower of chives, fold in 10s, rest 10s off the flame, plate golden."
 )
 
 
